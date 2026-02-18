@@ -208,7 +208,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
-  webify:
+  webify_toolkit:
     dependency: "direct main"
     description:
       path: ".."

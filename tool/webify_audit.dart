@@ -60,7 +60,9 @@ void main(List<String> args) {
       _pass('Open Graph tags found');
       passed++;
     } else {
-      _warn('No Open Graph tags in web/index.html (will be set by webify)');
+      _warn(
+        'No Open Graph tags in web/index.html (will be set by webify_toolkit)',
+      );
       warnings++;
     }
 
@@ -122,15 +124,18 @@ void main(List<String> args) {
     warnings++;
   }
 
-  // Check pubspec.yaml for webify
+  // Check pubspec.yaml for webify_toolkit (or legacy webify)
   final pubspec = File('pubspec.yaml');
   if (pubspec.existsSync()) {
     final content = pubspec.readAsStringSync();
-    if (content.contains('webify:')) {
-      _pass('webify is in dependencies');
+    if (content.contains('webify_toolkit:')) {
+      _pass('webify_toolkit is in dependencies');
+      passed++;
+    } else if (content.contains('webify:')) {
+      _pass('webify is in dependencies (legacy package name)');
       passed++;
     } else {
-      _info('webify not found in pubspec.yaml dependencies');
+      _info('webify_toolkit not found in pubspec.yaml dependencies');
     }
   }
 

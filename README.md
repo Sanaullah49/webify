@@ -1,18 +1,18 @@
-# webify
+# webify_toolkit
 
-[![pub package](https://img.shields.io/pub/v/webify.svg)](https://pub.dev/packages/webify)
-[![likes](https://img.shields.io/pub/likes/webify)](https://pub.dev/packages/webify/score)
-[![pub points](https://img.shields.io/pub/points/webify)](https://pub.dev/packages/webify/score)
-[![popularity](https://img.shields.io/pub/popularity/webify)](https://pub.dev/packages/webify/score)
+[![pub package](https://img.shields.io/pub/v/webify_toolkit.svg)](https://pub.dev/packages/webify_toolkit)
+[![likes](https://img.shields.io/pub/likes/webify_toolkit)](https://pub.dev/packages/webify_toolkit/score)
+[![pub points](https://img.shields.io/pub/points/webify_toolkit)](https://pub.dev/packages/webify_toolkit/score)
+[![popularity](https://img.shields.io/pub/popularity/webify_toolkit)](https://pub.dev/packages/webify_toolkit/score)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Flutter Web SEO toolkit for meta tags, structured data (JSON-LD), sitemap generation, social preview cards, and analytics integration.
 
-## Why webify?
+## Why webify_toolkit?
 
-Flutter Web UI is rendered mainly in a `<canvas>`, which limits crawler visibility of visual content. `webify` adds crawler-visible metadata in `<head>` and optional fallback content.
+Flutter Web UI is rendered mainly in a `<canvas>`, which limits crawler visibility of visual content. `webify_toolkit` adds crawler-visible metadata in `<head>` and optional fallback content.
 
-With `webify`, you can:
+With `webify_toolkit`, you can:
 - Set per-page `<title>`, `description`, canonical, Open Graph, and Twitter cards
 - Add Schema.org JSON-LD for rich results
 - Generate `sitemap.xml` and `robots.txt`
@@ -37,7 +37,7 @@ With `webify`, you can:
 
 ```yaml
 dependencies:
-  webify: ^0.1.0
+  webify_toolkit: ^0.1.0
 ```
 
 Then:
@@ -52,7 +52,7 @@ flutter pub get
 
 ```dart
 import 'package:flutter/widgets.dart';
-import 'package:webify/webify.dart';
+import 'package:webify_toolkit/webify.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -76,7 +76,7 @@ void main() {
 
 ```dart
 import 'package:flutter/material.dart';
-import 'package:webify/webify.dart';
+import 'package:webify_toolkit/webify.dart';
 
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
@@ -123,7 +123,7 @@ SeoPage(
 For GA4/GTM/Plausible, import the web-specific barrel:
 
 ```dart
-import 'package:webify/webify_web.dart';
+import 'package:webify_toolkit/webify_web.dart';
 
 Webify.initialize(
   config: WebifyConfig(
@@ -189,7 +189,7 @@ A complete working example is included in `/example`.
 
 ## Platform Behavior
 
-`webify` is safe on all Flutter platforms. On non-web targets (Android, iOS, macOS, Linux, Windows), web-specific operations are no-op by design.
+`webify_toolkit` is safe on all Flutter platforms. On non-web targets (Android, iOS, macOS, Linux, Windows), web-specific operations are no-op by design.
 
 ## Publishing Checklist (pub.dev)
 

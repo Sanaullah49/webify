@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:webify/webify.dart';
-import 'package:webify/webify_web.dart';
+import 'package:webify_toolkit/webify.dart';
+import 'package:webify_toolkit/webify_web.dart';
 
 import 'pages/about_page.dart';
 import 'pages/blog_page.dart';

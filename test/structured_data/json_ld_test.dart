@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:webify/webify.dart';
+import 'package:webify_toolkit/webify.dart';
 
 void main() {
   group('OrganizationSchema', () {

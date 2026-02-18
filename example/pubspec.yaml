@@ -12,7 +12,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  webify:
+  webify_toolkit:
     path: ../
 
 dev_dependencies:

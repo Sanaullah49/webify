@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:webify/webify.dart';
+import 'package:webify_toolkit/webify.dart';
 
 class AboutPage extends StatelessWidget {
   const AboutPage({super.key});
@@ -144,11 +144,11 @@ class AboutPage extends StatelessWidget {
                           const SizedBox(height: 12),
                           _linkTile(
                             icon: Icons.public,
-                            title: 'pub.dev/packages/webify',
+                            title: 'pub.dev/packages/webify_toolkit',
                             subtitle: 'View package on pub.dev',
                             onTap: () => _showLinkSnackbar(
                               context,
-                              'https://pub.dev/packages/webify',
+                              'https://pub.dev/packages/webify_toolkit',
                             ),
                           ),
                           _linkTile(

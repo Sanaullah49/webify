@@ -1,10 +1,10 @@
-/// Web-specific exports for webify.
+/// Web-specific exports for webify_toolkit.
 ///
 /// Import this instead of `webify.dart` when you only target web
 /// and want access to web-specific analytics providers.
 ///
 /// ```dart
-/// import 'package:webify/webify_web.dart';
+/// import 'package:webify_toolkit/webify_web.dart';
 ///
 /// Webify.initialize(
 ///   config: WebifyConfig(

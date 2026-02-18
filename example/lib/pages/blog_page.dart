@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:webify/webify.dart';
+import 'package:webify_toolkit/webify.dart';
 
 class BlogPage extends StatelessWidget {
   const BlogPage({super.key});

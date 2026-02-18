@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:webify/webify.dart';
+import 'package:webify_toolkit/webify.dart';
 
 void main() {
   group('SeoImage', () {
