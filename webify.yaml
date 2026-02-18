@@ -1,0 +1,37 @@
+# Webify Configuration
+# Run: dart run tool/webify_generate.dart
+
+base_url: https://myapp.com
+output_dir: web
+
+# Routes for sitemap.xml
+routes:
+  - path: /
+    priority: 1.0
+    changefreq: daily
+
+  - path: /about
+    priority: 0.8
+    changefreq: monthly
+
+  - path: /products
+    priority: 0.9
+    changefreq: weekly
+
+  - path: /blog
+    priority: 0.7
+    changefreq: daily
+
+  - path: /contact
+    priority: 0.5
+    changefreq: yearly
+
+# Paths to disallow in robots.txt
+disallow:
+  - /admin
+  - /api
+  - /_internal
+
+# Paths to explicitly allow
+allow:
+  - /

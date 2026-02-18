@@ -1,0 +1,39 @@
+name: webify
+description: >
+  Flutter Web SEO Toolkit — Meta tags, structured data (JSON-LD),
+  sitemap generation, social preview cards, and analytics integration.
+  Make your Flutter Web app visible to search engines.
+version: 0.1.0
+homepage: https://github.com/Sanaullah49/webify
+repository: https://github.com/Sanaullah49/webify
+issue_tracker: https://github.com/Sanaullah49/webify/issues
+documentation: https://github.com/Sanaullah49/webify#readme
+
+topics:
+  - seo
+  - web
+  - meta-tags
+  - analytics
+  - structured-data
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
